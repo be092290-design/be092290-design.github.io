@@ -53,7 +53,7 @@ window.SITE = {
   hero: {
     eyebrow: "Portfolio, 2026",                         // السطر الصغير فوق الاسم
     nameLines: ["Belal", "Abd El Hamed"],               // اسمك، كل سطر في عنصر لوحده
-    tagline: "LIVE TEST: this sentence lives only in content.js, and the page follows it.",
+    tagline: "I build things that have to be measured: simulations that compare strategies, models tested on data they have not seen, and small circuits that sense the room.", // الجملة اللي تحت الاسم
     buttons: [
       { label: "View work",    target: "work",    style: "primary" },  // زرار يوديك لقسم (target = اسم القسم)
       { label: "Get in touch", target: "contact", style: "ghost" }     // style: primary = مليان، ghost = مفرّغ
@@ -92,7 +92,7 @@ window.SITE = {
   ------------------------------------------------------------- */
   projects: [
     {
-      title: "StorIQ (title edited in content.js)",
+      title: "StorIQ",
       role: "University storage, simulated.",
       description: "A two-tier storage system for a university, hot storage over an archive, modelled in Python with SimPy. I built three migration strategies and ran thirty replications of each, then used a paired t-test to tell a real difference from run-to-run noise.",
       tags: ["Python", "SimPy", "Paired t-test", "30 replications"],
