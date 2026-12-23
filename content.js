@@ -53,7 +53,7 @@ window.SITE = {
   hero: {
     eyebrow: "Portfolio, 2026",                         // السطر الصغير فوق الاسم
     nameLines: ["Belal", "Abd El Hamed"],               // اسمك، كل سطر في عنصر لوحده
-    tagline: "LIVE TEST: this sentence was changed only inside content.js, and the page picked it up:", simulations that compare strategies, models tested on data they have not seen, and small circuits that sense the room.", // الجملة اللي تحت الاسم
+    tagline: "LIVE TEST: this sentence lives only in content.js, and the page follows it.",
     buttons: [
       { label: "View work",    target: "work",    style: "primary" },  // زرار يوديك لقسم (target = اسم القسم)
       { label: "Get in touch", target: "contact", style: "ghost" }     // style: primary = مليان، ghost = مفرّغ
