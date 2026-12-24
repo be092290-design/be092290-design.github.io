@@ -115,6 +115,30 @@ window.SITE = {
       link: "",
       image: ""
     },
+    {
+      title: "K-map solver",
+      role: "Boolean functions, minimised.",
+      description: "A Python tool that takes minterms and don't-cares and returns the smallest sum of products: Quine-McCluskey for the prime implicants, an exact search for the cover, and a drawn map with the groups outlined. Every answer is checked against the truth table.",
+      tags: ["Python", "Quine-McCluskey", "Karnaugh map"],
+      link: "https://github.com/be092290-design/kmap-solver",
+      image: ""
+    },
+    {
+      title: "Subnet calculator",
+      role: "Subnets from host counts.",
+      description: "Plans a VLSM layout from a network and a list of host counts, giving every subnet its mask, usable range, broadcast and gateway, and checking that nothing overlaps. Also reads a single mask back into its range.",
+      tags: ["Python", "IPv4", "VLSM"],
+      link: "https://github.com/be092290-design/subnet-calculator",
+      image: ""
+    },
+    {
+      title: "Sorting visualizer",
+      role: "Five sorts, counted.",
+      description: "One page that animates bubble, insertion, selection, merge and quick sort and counts the comparisons, swaps and writes as they happen, so two algorithms can be compared on the same input.",
+      tags: ["JavaScript", "Algorithms", "Visualisation"],
+      link: "https://github.com/be092290-design/sorting-visualizer",
+      image: ""
+    },
 
     // ===== مثال لمشروع رابع (مش ظاهر دلوقتي) =====
     // عشان يظهر على الموقع: شيل // من أول كل سطر في البلوك اللي تحت،
