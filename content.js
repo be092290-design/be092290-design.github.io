@@ -96,7 +96,7 @@ window.SITE = {
       role: "University storage, simulated.",
       description: "A two-tier storage system for a university, hot storage over an archive, modelled in Python with SimPy. I built three migration strategies and ran thirty replications of each, then used a paired t-test to tell a real difference from run-to-run noise.",
       tags: ["Python", "SimPy", "Paired t-test", "30 replications"],
-      link: "",
+      link: "https://github.com/be092290-design/storiq",
       image: ""
     },
     {
